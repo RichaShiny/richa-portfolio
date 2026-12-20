@@ -56,10 +56,10 @@ if (svg && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
   for (let i = 0; i < total; i++) {
     const angle = Math.random() * Math.PI * 2;
     const radius = 85 + Math.random() * 255;
-    const speed = 0.00016 + Math.random() * 0.00034;
+    const speed = 0.00024 + Math.random() * 0.00036;
     const phase = Math.random() * Math.PI * 2;
     const node = document.createElementNS(NS, 'circle');
-    node.setAttribute('r', String(1.4 + Math.random() * 2.2));
+    node.setAttribute('r', String(1.9 + Math.random() * 2.6));
     node.setAttribute('class', `field-particle${i % 12 === 0 ? ' hot' : ''}`);
     particlesGroup.appendChild(node);
     particles.push({ node, angle, radius, speed, phase });
@@ -87,7 +87,7 @@ if (svg && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
       const y = cy + Math.sin(a) * r * .72 + pointerY * (p.radius / 340);
       p.node.setAttribute('cx', x.toFixed(2));
       p.node.setAttribute('cy', y.toFixed(2));
-      p.node.setAttribute('opacity', String(.28 + (i % 7) * .07));
+      p.node.setAttribute('opacity', String(.5 + (i % 7) * .075));
       return [x, y];
     });
     lines.forEach((line, i) => {
