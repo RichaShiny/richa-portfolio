@@ -263,3 +263,12 @@ h1,h2 { font-family:var(--display);overflow-wrap:anywhere }
   .about-photo { margin:0 }
   .about-links { margin-top:8px }
 }
+
+/* Keep the extended primary navigation clear of the brand and theme switch. */
+@media (min-width:1001px) and (max-width:1150px) {
+  .site-header .nav { gap:18px }
+  .site-header .availability { display:none }
+}
+.mobile-nav.open { max-height:calc(100dvh - 100px); overflow-y:auto }
+#publications, #develop-for-good { scroll-margin-top:90px }
+.paper-title { font-size:clamp(30px,4vw,56px); font-weight:500; line-height:1.09; letter-spacing:-.045em; margin:16px 0 22px }
